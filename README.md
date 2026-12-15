@@ -12,10 +12,6 @@ Dependencies: none
 - [Installation](#installation)
 - [Uninstallation](#uninstallation)
 - [Configuration](#configuration)
-- [Message text](#message-text)
-- [Turning the system on and off](#turning-the-system-on-and-off)
-- [Monkey-patching](#monkey-patching)
-- [Public API reference](#public-api-reference)
 - [Technical notes and limitations](#technical-notes-and-limitations)
 - [Changelog](#changelog)
 
